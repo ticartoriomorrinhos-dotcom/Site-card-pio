@@ -35,7 +35,11 @@ p, h1, h2 { margin: 0; }
   box-shadow: 0 12px 55px #4f462512;
 }
 .event-header { text-align: center; }
-.brand-art { width: 100%; height: auto; }
+.brand-header { position: relative; height: 30.13cqw; }
+.brand-corner { position: absolute; top: 0; height: 100%; width: auto; }
+.brand-corner-left { left: 0; }
+.brand-corner-right { right: 0; }
+.brand-logo { position: absolute; top: 1.5cqw; left: 50%; transform: translateX(-50%); width: 29.5cqw; height: 27.6cqw; object-fit: contain; }
 .eyebrow {
   margin-top: .7cqw;
   padding-left: 1.25cqw;
@@ -85,7 +89,6 @@ h1 span { display: block; flex-shrink: 0; white-space: nowrap; transform: scaleX
 .menu-card h2 span { display: block; }
 .menu-card p { font-size: 2.9cqw; line-height: 1.055; letter-spacing: -.055cqw; }
 .menu-line { display: block; white-space: nowrap; }
-.mobile-separator { display: none; }
 .category-icon { width: 6.1cqw; height: 6.1cqw; object-fit: contain; flex-shrink: 0; border-radius: 50%; }
 .barbecue { min-height: 27.5cqw; }
 .barbecue h2 { font-size: 3.72cqw; letter-spacing: -.1cqw; }
@@ -121,7 +124,6 @@ h1 span { display: block; flex-shrink: 0; white-space: nowrap; transform: scaleX
   .menu-card h2, .barbecue h2 { font-size: 5.4cqw; min-height: 7.5cqw; margin-bottom: 1.5cqw; letter-spacing: -.08cqw; }
   .menu-card p { font-size: 4.8cqw; line-height: 1.2; letter-spacing: -.05cqw; }
   .menu-line { display: inline; white-space: normal; }
-  .mobile-separator { display: inline; }
   .barbecue h2 span { transform: none; }
   .category-icon { width: 7.8cqw; height: 7.8cqw; }
   .cold-cuts h2 { justify-content: space-between; }

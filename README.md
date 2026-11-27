@@ -1,8 +1,8 @@
 # Cardápio da Confraternização 2026
 
-Página em português que reproduz o cardápio fornecido. O logotipo, os ornamentos e os ícones foram extraídos da referência original. Títulos, informações do evento e pratos são texto HTML. Fontes locais: Bodoni Moda e Times New Roman, escolhidas por semelhança visual; a imagem não informa o nome das fontes originais.
+Página em português que reproduz o cardápio fornecido. Os ornamentos e os ícones foram extraídos da referência original. O logotipo foi restaurado em alta resolução com fundo transparente a partir da marca presente na referência. Títulos, informações do evento e pratos são texto HTML. Fontes locais: Bodoni Moda e Times New Roman, escolhidas por semelhança visual; a imagem não informa o nome das fontes originais.
 
-Em telas a partir de 481 px, o cardápio mantém as duas colunas da imagem. Em celulares menores, as seções ficam em uma coluna para facilitar a leitura. As repetições de azeitona e torresmo presentes na referência foram preservadas.
+Em telas a partir de 481 px, o cardápio mantém as duas colunas da imagem. Em celulares menores, as seções ficam em uma coluna para facilitar a leitura. O texto foi revisado, e azeitona sem caroço e torresmo aparecem uma única vez na seção de frios.
 
 ## Desenvolvimento
 

@@ -16,9 +16,13 @@ export function App() {
   return (
     <main className="menu-sheet" aria-label="Cardápio da confraternização de 2026">
       <header className="event-header">
-        <img className="brand-art" src={asset('cabecalho')}
-          alt="Cartório do 1º Ofício de Notas e Registro de Imóveis — Morrinhos, Goiás"
-          width="687" height="207" fetchPriority="high" />
+        <div className="brand-header">
+          <img className="brand-corner brand-corner-left" src={asset('cabecalho-esquerdo')} alt="" width="245" height="207" />
+          <img className="brand-corner brand-corner-right" src={asset('cabecalho-direito')} alt="" width="246" height="207" />
+          <img className="brand-logo" src={asset('logo-cartorio-hd')}
+            alt="Cartório do 1º Ofício de Notas e Registro de Imóveis — Morrinhos, Goiás"
+            width="1254" height="1254" fetchPriority="high" />
+        </div>
         <p className="eyebrow">Cardápio da</p>
         <h1><span>Confraternização</span></h1>
         <div className="event-year" aria-label="2026">
@@ -39,7 +43,7 @@ export function App() {
       </header>
       <div className="menu-grid">
         <div className="menu-column starters">
-          <MenuSection id="churrasco" title="Entrada - Churrasco" className="barbecue">
+          <MenuSection id="churrasco" title="Entrada – Churrasco" className="barbecue">
             <span className="menu-line">Carnes: picanha, cupim, contrafilé</span>{' '}
             <span className="menu-line">e alcatra • Mandioca cozida •</span>{' '}
             <span className="menu-line">Tulipa de frango • Mandioca frita</span>{' '}
@@ -47,13 +51,12 @@ export function App() {
             <span className="menu-line">• Linguiça toscana • Batata frita •</span>{' '}
             <span className="menu-line">Pernil de porco</span>
           </MenuSection>
-          <MenuSection id="frios" title="Entrada - Frios" icon="frios" className="cold-cuts">
+          <MenuSection id="frios" title="Entrada – Frios" icon="frios" className="cold-cuts">
             <span className="menu-line">Presunto • Torradinha • Muçarela</span>{' '}
             <span className="menu-line">• Pão sírio • Salaminho •</span>{' '}
             <span className="menu-line">Linguiça calabresa acebolada •</span>{' '}
             <span className="menu-line">Azeitona sem caroço • Torresmo</span>{' '}
-            <span className="menu-line">• Azeitona sem caroço • Torresmo</span>{' '}
-            <span className="mobile-separator" aria-hidden="true">• </span><span className="menu-line">Ovos de codorna • Mortadela</span>{' '}
+            <span className="menu-line">• Ovos de codorna • Mortadela</span>{' '}
             <span className="menu-line">defumada • Palmito • Queijo</span>{' '}
             <span className="menu-line">temperado • Patê de frango e</span>{' '}
             <span className="menu-line">patê de abacaxi</span>
@@ -74,7 +77,7 @@ export function App() {
           <MenuSection id="bebidas" title="Bebidas" icon="bebidas" className="drinks">
             <span className="menu-line">Coca-Cola • Guaraná Antarctica •</span>{' '}
             <span className="menu-line">Suco de laranja • Suco de uva •</span>{' '}
-            <span className="menu-line">Água de copinho</span>
+            <span className="menu-line">Água em copinho</span>
           </MenuSection>
         </div>
       </div>
