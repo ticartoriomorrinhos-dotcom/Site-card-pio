@@ -13,3 +13,4 @@ Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts
 - Keep Portuguese spelling and punctuation reviewed. Azeitona sem caroço and torresmo must each appear once in the frios section.
 - Preserve the original menu composition and gold/cream palette. Use the separate high-resolution logo asset in the header rather than displaying the logo embedded in the low-resolution reference crop.
 - Keep `vercel.json` publishing `dist/client`. The user authorized sending completed corrections directly to GitHub `main` for validation in Vercel.
+- Use crisp vector icons for all menu categories, date and location. Every category must have its icon before the title on the left, including churrasco and frios, on desktop and mobile. Preserve gold circular category badges and allow longer titles to wrap without overlapping content.

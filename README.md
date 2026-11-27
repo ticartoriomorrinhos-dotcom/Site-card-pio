@@ -28,4 +28,6 @@ A pasta `dist` contém os empacotamentos de diferentes plataformas; o HTML da p�
 
 Para alterar textos, edite `src/App.jsx`. O layout e os estilos ficam em `src/styles.css`. As imagens e fontes estão em `public/assets/`.
 
+Os ícones de categoria, calendário e localização são arquivos SVG da biblioteca Tabler Icons, adaptados à paleta do cardápio. Os SVGs e a licença MIT ficam em `public/assets/icons/`. Todos os cartões exibem um ícone à esquerda do título, incluindo churrasco e frios.
+
 Fonte Bodoni Moda: https://fonts.google.com/specimen/Bodoni+Moda (SIL Open Font License).

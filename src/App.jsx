@@ -1,11 +1,12 @@
 const asset = (name) => `/assets/${name}.webp`;
+const iconAsset = (name) => `/assets/icons/${name}.svg`;
 
 function MenuSection({ id, title, icon, children, className = '' }) {
   return (
     <section className={`menu-card ${className}`} aria-labelledby={id}>
       <h2 id={id}>
-        {icon ? <img className="category-icon" src={asset(icon)} alt="" /> : null}
-        <span>{title}</span>
+        {icon ? <span className="category-icon" aria-hidden="true"><img src={iconAsset(icon)} alt="" width="24" height="24" /></span> : null}
+        <span className="category-title">{title}</span>
       </h2>
       <p>{children}</p>
     </section>
@@ -32,18 +33,18 @@ export function App() {
         </div>
         <div className="event-details">
           <div className="event-date">
-            <img src={asset('calendario')} alt="" />
+            <img src={iconAsset('calendario')} alt="" width="24" height="24" />
             <time dateTime="2026-11-28">28 de novembro de 2026</time>
           </div>
           <div className="event-location">
-            <img src={asset('local')} alt="" />
+            <img src={iconAsset('local')} alt="" width="24" height="24" />
             <p>Recanto da Glória<span>Morrinhos/GO</span></p>
           </div>
         </div>
       </header>
       <div className="menu-grid">
         <div className="menu-column starters">
-          <MenuSection id="churrasco" title="Entrada – Churrasco" className="barbecue">
+          <MenuSection id="churrasco" title="Entrada – Churrasco" icon="churrasco" className="barbecue">
             <span className="menu-line">Carnes: picanha, cupim, contrafilé</span>{' '}
             <span className="menu-line">e alcatra • Mandioca cozida •</span>{' '}
             <span className="menu-line">Tulipa de frango • Mandioca frita</span>{' '}
