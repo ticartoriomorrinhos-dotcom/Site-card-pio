@@ -20,6 +20,12 @@ npm run test:sites
 
 Os arquivos estáticos para hospedagem são gerados em `dist/client`. A pasta também inclui o empacotamento compatível com Sites. A prévia local não publica o conteúdo na internet.
 
+## Vercel
+
+Importe este repositório mantendo a raiz do projeto no diretório principal. O arquivo `vercel.json` define o framework Vite, o comando `npm run build` e a pasta de publicação `dist/client`.
+
+A pasta `dist` contém os empacotamentos de diferentes plataformas; o HTML da página está em `dist/client/index.html`. Publicar somente `dist` causa erro 404 na página inicial. Novos commits na branch de produção acionam uma nova publicação quando a integração com o GitHub está habilitada.
+
 Para alterar textos, edite `src/App.jsx`. O layout e os estilos ficam em `src/styles.css`. As imagens e fontes estão em `public/assets/`.
 
 Fonte Bodoni Moda: https://fonts.google.com/specimen/Bodoni+Moda (SIL Open Font License).
